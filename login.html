@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | CineBook</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="login">
+  <nav class="topnav">
+    <a class="logo" href="index.html">Cine<span>Book</span></a>
+    <div class="nav-links">
+      <a href="index.html">Movies</a>
+      <a href="bookings.html">My Bookings</a>
+      <a href="admin.html">Admin</a>
+    </div>
+    <div class="nav-actions">
+      <span class="chip" data-user-chip style="display:none;"></span>
+      <button class="btn secondary" data-logout style="display:none;">Logout</button>
+      <a class="btn primary" data-login-link href="login.html">Login</a>
+      <a class="btn ghost" data-register-link href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div id="toast" class="alert" style="display:none;"></div>
+    <div class="section-title">
+      <h2>Login to Continue</h2>
+    </div>
+    <form class="form" id="login-form">
+      <div class="stack">
+        <div class="field">
+          <label>Email or Username</label>
+          <input required name="identifier" placeholder="you@example.com or username">
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input required name="password" type="password" placeholder="••••••••">
+        </div>
+        <label class="inline" style="cursor:pointer;">
+          <input type="checkbox" name="admin" value="1">
+          <span>Login as Admin</span>
+        </label>
+        <button class="btn primary" type="submit">Login</button>
+        <div class="muted">New Here? <a href="register.html">Create an Account</a></div>
+      </div>
+    </form>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+

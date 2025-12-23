@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Seats | CineBook</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="seats">
+  <nav class="topnav">
+    <a class="logo" href="index.html">Cine<span>Book</span></a>
+    <div class="nav-links">
+      <a href="index.html">Movies</a>
+      <a href="bookings.html">My Bookings</a>
+      <a href="admin.html">Admin</a>
+    </div>
+    <div class="nav-actions">
+      <span class="chip" data-user-chip style="display:none;"></span>
+      <button class="btn secondary" data-logout style="display:none;">Logout</button>
+      <a class="btn primary" data-login-link href="login.html">Login</a>
+      <a class="btn ghost" data-register-link href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <div class="page" id="seat-wrapper">
+    <div id="toast" class="alert" style="display:none;"></div>
+    <div class="section-title">
+      <div>
+        <h2 id="seat-movie-title">Select Seats</h2>
+        <div class="muted" id="seat-movie-meta"></div>
+      </div>
+      <div class="chip">Pick Your Seats</div>
+    </div>
+
+    <div class="seats">
+      <div class="legend">
+        <span><span class="badge"></span> Available</span>
+        <span><span class="badge selected"></span> Selected</span>
+        <span><span class="badge taken"></span> Booked</span>
+      </div>
+
+      <div class="seat-grid" id="seat-grid"></div>
+
+      <div class="card-footer">
+        <div class="muted">Total: <strong id="seat-total">₹0</strong></div>
+        <button class="btn primary" id="seat-submit">Proceed to Payment</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+

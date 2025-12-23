@@ -1,0 +1,70 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# ----- Editor / IDE -----
+# VS Code
+.vscode/
+# JetBrains IDEs
+.idea/
+# Other editors
+*.sublime-workspace
+*.sublime-project
+
+# ----- Node / JavaScript (optional but common) -----
+# dependencies
+node_modules/
+
+# lockfiles (usually you commit these; uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# npm / yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----- Build / Output -----
+# common build / publish folders
+dist/
+build/
+out/
+public/build/
+tmp/
+temp/
+
+# caches used by common tools/builders
+.cache/
+.parcel-cache/
+.vite/
+.esbuild/
+
+# compiled/minified files (uncomment if you prefer to ignore built assets)
+# *.min.js
+# *.min.css
+# *.map
+
+# ----- Environment / Secrets -----
+.env
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# ----- Tests / Coverage -----
+coverage/
+.nyc_output/
+
+# ----- Other common things -----
+# System pid / lock files
+*.pid
+*.pid.lock
+
+# Mac resource forks, Windows metadata, etc.
+Icon?
+Desktop.ini
+
+# Misc
+.history/
+*.log

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings | CineBook</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="bookings">
+  <nav class="topnav">
+    <a class="logo" href="index.html">Cine<span>Book</span></a>
+    <div class="nav-links">
+      <a href="index.html">Movies</a>
+      <a class="active" href="bookings.html">My Bookings</a>
+      <a href="admin.html">Admin</a>
+    </div>
+    <div class="nav-actions">
+      <span class="chip" data-user-chip style="display:none;"></span>
+      <button class="btn secondary" data-logout style="display:none;">Logout</button>
+      <a class="btn primary" data-login-link href="login.html">Login</a>
+      <a class="btn ghost" data-register-link href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div id="toast" class="alert" style="display:none;"></div>
+    <div class="section-title">
+      <h2>Your Tickets</h2>
+      <div class="chip">Stored in Your Browser</div>
+    </div>
+    <div class="stack" id="booking-list"></div>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+

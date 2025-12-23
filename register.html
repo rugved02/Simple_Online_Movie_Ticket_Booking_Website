@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | CineBook</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="register">
+  <nav class="topnav">
+    <a class="logo" href="index.html">Cine<span>Book</span></a>
+    <div class="nav-links">
+      <a href="index.html">Movies</a>
+      <a href="bookings.html">My Bookings</a>
+      <a href="admin.html">Admin</a>
+    </div>
+    <div class="nav-actions">
+      <span class="chip" data-user-chip style="display:none;"></span>
+      <button class="btn secondary" data-logout style="display:none;">Logout</button>
+      <a class="btn primary" data-login-link href="login.html">Login</a>
+      <a class="btn ghost" data-register-link href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div id="toast" class="alert" style="display:none;"></div>
+    <div class="section-title">
+      <h2>Create your account</h2>
+    </div>
+    <form class="form" id="register-form">
+      <div class="form-grid">
+        <div class="field">
+          <label>Full Name</label>
+          <input required name="name" placeholder="Alex Doe">
+        </div>
+        <div class="field">
+          <label>Username</label>
+          <input required name="username" placeholder="alexd">
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input required name="email" type="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input required name="password" type="password" placeholder="••••••••">
+        </div>
+      </div>
+      <div class="inline" style="margin-top:12px;">
+        <button class="btn primary" type="submit">Register</button>
+        <span class="muted">Already registered? <a href="login.html">Login</a></span>
+      </div>
+    </form>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+

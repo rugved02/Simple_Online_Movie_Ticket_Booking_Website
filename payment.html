@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment | CineBook</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="payment">
+  <nav class="topnav">
+    <a class="logo" href="index.html">Cine<span>Book</span></a>
+    <div class="nav-links">
+      <a href="index.html">Movies</a>
+      <a href="bookings.html">My Bookings</a>
+      <a href="admin.html">Admin</a>
+    </div>
+    <div class="nav-actions">
+      <span class="chip" data-user-chip style="display:none;"></span>
+      <button class="btn secondary" data-logout style="display:none;">Logout</button>
+      <a class="btn primary" data-login-link href="login.html">Login</a>
+      <a class="btn ghost" data-register-link href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <div class="page" id="payment-wrap">
+    <div id="toast" class="alert" style="display:none;"></div>
+    <div class="section-title">
+      <h2>Checkout</h2>
+      <div class="chip">Secure Payment</div>
+    </div>
+
+    <div class="grid">
+      <div class="card payment-summary">
+        <h3>Booking Summary</h3>
+        <div class="muted">Movie</div>
+        <div id="pay-movie" class="value"></div>
+        <div class="muted">Seats</div>
+        <div id="pay-seats"></div>
+        <div class="muted">Amount</div>
+        <div id="pay-amount" class="value"></div>
+      </div>
+      <div class="card payment-summary">
+        <h3>Payment</h3>
+        <div class="muted">Billed to</div>
+        <div id="pay-user"></div>
+        <div class="divider"></div>
+        <label class="field">
+          <span>Card Number</span>
+          <input placeholder="1111 2222 3333 4444" value="4111 1111 1111 1111">
+        </label>
+        <div class="form-grid">
+          <label class="field">
+            <span>Expiry</span>
+            <input placeholder="MM/YY" value="12/29">
+          </label>
+          <label class="field">
+            <span>CVV</span>
+            <input placeholder="123" value="123">
+          </label>
+        </div>
+        <button class="btn primary" id="pay-btn">Pay &amp; Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
